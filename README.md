@@ -133,8 +133,4 @@ Feel free to contribute or open issues!
 
 ---
 
-这样写好之后，你只要把它放在项目根目录，命名成 `README.md`，以后任何人都能按步骤跑起来，还能快速定位问题。
-
-要不要我也帮你生成一个简单的 `docs/home.png` 和 `docs/result.png` 的占位图，方便 README 看起来更完整？（可以用 Flutter 截屏或者我帮你生成一个示意图）
-```
 
